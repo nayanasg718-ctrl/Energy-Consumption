@@ -59,7 +59,8 @@
 ⭐ Conclusion
       The Energy Consumption Analysis Power BI Dashboard demonstrates how raw energy data can be transformed into an interactive business intelligence solution.    The project combines data cleaning, transformation, DAX calculations, visualization, and dashboard design to generate actionable insights from energy     consumption data.
 
-
+Dashboard Screenshot
+https://github.com/nayanasg718-ctrl/Energy-Consumption/blob/main/Energy%20Consumption.png
      
    
 
